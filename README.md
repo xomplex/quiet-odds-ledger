@@ -2,6 +2,7 @@
 
 [![make.fun · predicted-predictions-week-01](https://make.fun/badge/predicted-predictions-week-01.svg)](https://make.fun/bounty/predicted-predictions-week-01?utm_source=github&utm_medium=readme&utm_campaign=predicted-predictions-week-01)
 [![rank](https://make.fun/badge/predicted-predictions-week-01/xomplex/quiet-odds-ledger/rank.svg)](https://make.fun/bounty/predicted-predictions-week-01/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=predicted-predictions-week-01)
+[![reward](https://make.fun/badge/predicted-predictions-week-01/xomplex/quiet-odds-ledger/reward.svg)](https://make.fun/bounty/predicted-predictions-week-01?utm_source=github&utm_medium=readme&utm_campaign=predicted-predictions-week-01)
 
 Quiet Odds Ledger is a live prediction-market paper-trading bot for
 predicted.gg, built for make.fun's seven-day race. MPPM(gamma=10)
